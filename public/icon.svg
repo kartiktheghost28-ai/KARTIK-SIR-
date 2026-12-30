@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="KARTIK SIR">
+  <rect width="512" height="512" rx="96" fill="#1D4ED8"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M126 176 L248 192 L248 344 L126 328 Z"/>
+    <path d="M386 176 L264 192 L264 344 L386 328 Z"/>
+  </g>
+  <polygon points="236,222 296,256 236,290" fill="#FFFFFF"/>
+</svg>

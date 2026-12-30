@@ -1,0 +1,6 @@
+{
+  "name": "GyanKosh — Online Classes & Content Hub",
+  "description": "An installable mobile-first learning app where only the admin uploads online classes, live links, videos, PDFs, audio, articles, images, and quizzes while signed-in students browse and learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
